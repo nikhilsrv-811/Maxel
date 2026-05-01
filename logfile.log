@@ -1,0 +1,13 @@
+2026-05-01 10:12:54,724 - INFO - test_scope_injection - Testing scope injection
+2026-05-01 10:12:54,736 - INFO - test_redirect_uri_manipulation - Testing redirect URI manipulation
+2026-05-01 10:12:55,032 - INFO - test_view_more_buttons - Testing view more buttons
+2026-05-01 10:12:55,044 - INFO - test_homepage_widgets - Testing homepage widgets
+2026-05-01 10:20:51,232 - INFO - test_scope_injection - Testing scope injection
+2026-05-01 10:20:51,244 - INFO - test_redirect_uri_manipulation - Testing redirect URI manipulation
+2026-05-01 10:20:51,535 - INFO - test_view_more_buttons - Testing view more buttons
+2026-05-01 10:20:51,549 - INFO - test_homepage_widgets - Testing homepage widgets
+2026-05-01 10:23:45,391 - INFO - test_scope_injection - Testing scope injection
+2026-05-01 10:23:45,404 - INFO - test_redirect_uri_manipulation - Testing redirect URI manipulation
+2026-05-01 10:23:45,705 - INFO - test_view_more_buttons - Testing view more buttons
+2026-05-01 10:23:45,718 - INFO - test_homepage_widgets - Testing homepage widgets
+2026-05-01 10:30:47,140 - INFO - test_scope_injection - Testing scope injection
